@@ -1,0 +1,10 @@
+User-agent: *
+Disallow:
+
+User-agent: Yandex
+Disallow:
+
+Host: https://praporec.com.ua/
+
+Sitemap: https://praporec.com.ua/sitemap
+Sitemap: https://praporec.com.ua/sitemap.xml

@@ -1,0 +1,5667 @@
+2025-01-14 22:27:45 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+LINE: 65
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-14 22:41:34 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+NOT FOUND!
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-14 22:43:22 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+NOT FOUND!
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-14 22:44:14 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+NOT FOUND!
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-14 22:46:04 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+NOT FOUND!
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-14 22:57:02 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+NOT FOUND!
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-14 23:00:36 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+NOT FOUND!
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-21 23:02:26 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-21 23:06:50 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-22 10:01:54 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
+2025-01-22 10:24:16 - MOD: Modification Default
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 39
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 20
+LINE: 59
+LINE: 80
+LINE: 99
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 23
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 25
+LINE: 31
+----------------------------------------------------------------
+MOD: Mega Filter PRO
+FILE: catalog/controller/common/column_left.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/column_right.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/content_top.php
+CODE: if (isset($part[0]) && $this->config->get($part[0] . '_status')) {
+LINE: 50
+FILE: catalog/controller/common/header.php
+CODE: 'filter_sub_category' => true
+LINE: 123
+FILE: catalog/controller/module/category.php
+CODE: 'filter_sub_category' => true
+LINE: 40
+LINE: 52
+FILE: admin/controller/design/layout.php
+CODE: foreach ($extensions as $code) {
+LINE: 374
+CODE: $this->response->setOutput(
+LINE: 264
+LINE: 419
+FILE: admin/model/design/layout.php
+CODE: $this->db->query("DELETE FROM " . DB_PREFIX . "layout_module WHERE layout_id = '" . (int)$layout_id . "'");
+LINE: 39
+LINE: 55
+FILE: system/engine/controller.php
+CODE: $this->registry = $registry;
+LINE: 54
+FILE: catalog/controller/product/special.php
+CODE: $product_total = $this->model_catalog_product->getTotalProductSpecials();
+LINE: 101
+FILE: catalog/controller/common/seo_url.php
+CODE: unset($data['route']);
+LINE: 120
+CODE: $query = $this->db->query("SELECT * FROM " . DB_PREFIX . "url_alias WHERE keyword = '" . $this->db->escape($part) . "'");
+LINE: 34
+REGEX: ~foreach *\( *\$parts as \$part *\) \{~
+LINE: 18
+FILE: catalog/controller/common/seo_pro.php
+CODE: if (rawurldecode($url) != rawurldecode($seo)) {
+LINE: 324
+CODE: $this->request->get['route'] = 'product/category';
+LINE: 86
+CODE: private function validate() {
+LINE: 328
+CODE: private $cache_data = null;
+LINE: 5
+CODE: $this->cache_data = $this->cache->get('seo_pro');
+LINE: 24
+CODE: $parts = explode(
+LINE: 66
+CODE: foreach ($parts as $keyword) {
+LINE: 71
+CODE: if (count($rows) == sizeof($parts)) {
+LINE: 110
+CODE: function index() {
+LINE: 43
+FILE: catalog/model/catalog/product.php
+CODE: $query = $this->db->query($sql);
+LINE: 203
+LINE: 266
+LINE: 528
+CODE: $query = $this->db->query("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 542
+CODE: $sql = ("SELECT COUNT(DISTINCT ps.product_id) AS total FROM " . DB_PREFIX . "product_special
+LINE: 553
+FILE: catalog/controller/product/category.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 211
+FILE: catalog/controller/product/search.php
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 231
+CODE: $data['categories'] = array();
+LINE: 188
+CODE: $data['products'] = array();
+LINE: 210
+CODE: $parts = explode('_', (string)$this->request->get['path']);
+LINE: 70
+CODE: $this->document->addLink($this->url->link('product/category', 'path=' . $this->request->get['path']), 'canonical');
+NOT FOUND!
+CODE: $url = '';
+LINE: 54
+LINE: 161
+LINE: 310
+LINE: 383
+LINE: 416
+LINE: 481
+CODE: $this->response->setOutput(
+LINE: 476
+LINE: 483
+LINE: 547
+LINE: 554
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 259
+FILE: catalog/controller/product/manufacturer.php
+CODE: $url = '';
+LINE: 134
+LINE: 264
+LINE: 333
+LINE: 362
+LINE: 423
+CODE: $this->response->setOutput(
+LINE: 72
+LINE: 79
+LINE: 428
+LINE: 435
+LINE: 495
+LINE: 502
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 223
+CODE: $url = '';
+LINE: 87
+LINE: 290
+LINE: 379
+LINE: 428
+CODE: $this->response->setOutput(
+LINE: 508
+LINE: 515
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 239
+CODE: $url = '';
+LINE: 47
+LINE: 160
+LINE: 229
+LINE: 258
+CODE: $this->response->setOutput(
+LINE: 314
+LINE: 321
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+NOT FOUND!
+FILE: catalog/controller/module/mega_filter.php
+CODE: $url = '';
+LINE: 115
+LINE: 279
+LINE: 344
+LINE: 373
+CODE: $this->response->setOutput(
+LINE: 436
+LINE: 444
+LINE: 451
+CODE: $product_total = $this->model_catalog_product->getTotalProducts($filter_data);
+LINE: 201
+FILE: system/library/mfilter_module.php
+CODE: class MegaFilterModule
+LINE: 21
+FILE: system/engine/event.php
+CODE: trigger($event, array $args = array()) {
+NOT FOUND!
+----------------------------------------------------------------
+MOD: Export/Import Tool (V3.9) for Ocstore 2.x
+FILE: admin/controller/common/menu.php
+CODE: $data['text_backup'] = $this->language->get('text_backup');
+LINE: 13
+CODE: $data['backup'] = $this->url->link('tool/backup', 'token=' . $this->session->data['token'],
+LINE: 124
+FILE: admin/language/english/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/language/pl-pl/common/menu.php
+CODE: $_['text_backup']
+LINE: 9
+FILE: admin/language/russian/common/menu.php
+CODE: $_['text_backup']
+LINE: 10
+FILE: admin/view/template/common/menu.tpl
+CODE: <li><a href="<?php echo $backup; ?>"><?php echo $text_backup; ?></a></li>
+LINE: 160
+FILE: admin/controller/common/column_left.php
+CODE: if ($this->user->hasPermission('access', 'tool/log')) {
+NOT FOUND!
+FILE: admin/language/pl-pl/common/column_left.php
+CODE: $_['text_backup']
+LINE: 10
+----------------------------------------------------------------
+MOD: ocMod for FastFood template
+FILE: system/library/weight.php
+CODE: return number_format($value, 2,
+LINE: 42
+LINE: 44
+FILE: admin/controller/common/filemanager.php
+CODE: 300000
+NOT FOUND!
+CODE: $data['affiliate']
+LINE: 130
+CODE: <?php echo $text_information; ?></a></li>
+LINE: 34
+FILE: admin/language/russian/russian.php
+CODE: // Error
+LINE: 147
+CODE: $this->request->get['route'] = 'information/information';
+LINE: 172
+CODE: case 'information_id':
+LINE: 257
+CODE: $category['name'],
+LINE: 138
+CODE: $this->config->get('config_telephone');
+LINE: 148
+CODE: $children_data[] = array(
+LINE: 189
+FILE: catalog/controller/common/home.php
+CODE: controller('common/header');
+LINE: 24
+FILE: catalog/controller/information/contact.php
+CODE: $this->config->get('config_fax');
+LINE: 113
+FILE: catalog/language/russian/russian.php
+CODE: // Error
+LINE: 78
+FILE: catalog/language/ukrainian/ukrainian.php
+CODE: // Error
+LINE: 62
+FILE: catalog/language/english/english.php
+CODE: // Error
+LINE: 78
+FILE: catalog/controller/api/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/checkout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 391
+LINE: 484
+FILE: catalog/controller/common/cart.php
+CODE: $data['text_items']
+LINE: 46
+CODE: $json['total']
+NOT FOUND!
+FILE: catalog/controller/d_quickcheckout/cart.php
+CODE: $data['text_items']
+NOT FOUND!
+CODE: $json['total']
+LINE: 318
+LINE: 377
+LINE: 409
+LINE: 479
+LINE: 502
+LINE: 570
+LINE: 597
+CODE: $data['text_items']
+LINE: 107
+CODE: $product['quantity'],
+LINE: 168
+FILE: catalog/controller/common/footer.php
+CODE: $data['newsletter'] = $this->url->link('account/newsletter', '', 'SSL');
+LINE: 92
+FILE: catalog/controller/module/slideshow.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+FILE: catalog/controller/module/banner.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+LINE: 10
+FILE: catalog/controller/module/carousel.php
+CODE: $this->document->
+LINE: 8
+LINE: 9
+CODE: $this->load->model('tool/image');
+LINE: 7
+CODE: 'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+LINE: 22
+CODE: $this->load->model('tool/image');
+LINE: 11
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: if ($category['category_id'] == $data['category_id']) {
+LINE: 41
+FILE: catalog/controller/common/search.php
+CODE: $this->load->language('common/search');
+LINE: 15
+CODE: getTotalProducts($filter_data) . ')' : ''),
+LINE: 217
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 422
+CODE: $data['products'][] = array(
+LINE: 435
+FILE: catalog/controller/product/product.php
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+LINE: 572
+CODE: $data['products'][] = array(
+LINE: 585
+CODE: $this->language->get('heading_title');
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $data['products'][] = array(
+NOT FOUND!
+CODE: $this->language->get('heading_title');
+LINE: 138
+CODE: $data['products'][] = array(
+LINE: 404
+CODE: $data['products'][] = array(
+LINE: 417
+FILE: catalog/controller/module/special.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+CODE: $this->language->get('heading_title');
+LINE: 75
+CODE: $data['products'][] = array(
+LINE: 271
+CODE: $data['products'][] = array(
+LINE: 284
+CODE: $this->language->get('heading_title');
+LINE: 16
+CODE: $data['products'][] = array(
+LINE: 388
+CODE: $data['products'][] = array(
+LINE: 401
+FILE: catalog/controller/module/latest.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/featured.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 190
+CODE: $data['products'][] = array(
+LINE: 203
+FILE: catalog/controller/module/bestseller.php
+CODE: $this->language->get('heading_title');
+LINE: 10
+CODE: $data['products'][] = array(
+LINE: 183
+CODE: $data['products'][] = array(
+LINE: 196
+CODE: $data['thumb'] = $this->model_tool_image->resize($category_info['image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+LINE: 148
+CODE: $result = $product_info;
+LINE: 461
+CODE: $data['images'] = array();
+LINE: 312
+CODE: $this->config->get('config_image_popup_height')),
+LINE: 319
+CODE: $product_info['points'];
+LINE: 370
+FILE: catalog/view/theme/fastfood/template/module/filterpro_products.tpl
+CODE: <?php foreach ($products as $product) { ?>
+LINE: 9
+FILE: catalog/view/theme/fastfood/template/product/product.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 49
+LINE: 63
+LINE: 79
+LINE: 96
+LINE: 347
+LINE: 364
+LINE: 381
+CODE: <option value=""><?php echo $text_select; ?></option>
+LINE: 47
+CODE: (<?php echo $option_value['price_prefix']; ?><?php echo $option_value['price']; ?>)
+LINE: 51
+LINE: 67
+LINE: 83
+LINE: 100
+LINE: 352
+LINE: 369
+LINE: 386
+FILE: catalog/view/theme/fastfood/template/product/quick_view.tpl
+CODE: value="<?php echo $option_value['product_option_value_id']; ?>"
+LINE: 69
+LINE: 83
+LINE: 101
+CODE: <option value=""><?php echo $text_select; ?></option>
+NOT FOUND!
+CODE: $product_option_value['weight'],
+LINE: 373
+CODE: public function getBestSellerProducts
+LINE: 309
+CODE: $data['options'] = array();
+LINE: 462
+CODE: 'product_option_value_id' =>
+LINE: 482
+LINE: 625
+----------------------------------------------------------------
+MOD: Secure Admin
+FILE: admin/controller/setting/setting.php
+CODE: $data['entry_maintenance'] = $this->language->get('entry_maintenance');
+LINE: 167
+CODE: if (isset($this->request->post['config_password'])) {
+LINE: 1408
+FILE: admin/language/english/setting/setting.php
+CODE: // Entry
+LINE: 39
+FILE: admin/view/template/setting/setting.tpl
+CODE: <label class="col-sm-2 control-label"><span data-toggle="tooltip" title="<?php echo $help_maintenance; ?>"><?php echo $entry_maintenance; ?></span></label>
+LINE: 1504
+FILE: admin/controller/common/login.php
+CODE: $this->load->language('common/login');
+LINE: 26
+CODE: $data['action'] = $this->url->link('common/login', '', 'SSL');
+LINE: 72
+----------------------------------------------------------------
+MOD: Simple Custom Data Admin
+FILE: admin/controller/sale/order.php
+CODE: $store_info = $this->model_setting_setting->getSetting('config', $order_info['store_id']);
+LINE: 1584
+LINE: 1830
+CODE: $shipping_address = str_replace(
+LINE: 1687
+LINE: 1916
+CODE: $payment_address = str_replace
+LINE: 1653
+CODE: $customer_group_info = $this->model_customer_customer_group->getCustomerGroup
+LINE: 878
+CODE: $data['shipping_address'] = str_replace(
+LINE: 977
+CODE: $data['payment_address'] = str_replace(
+LINE: 942
+CODE: $data['ip'] = $order_info['ip'];
+LINE: 1301
+FILE: admin/view/template/customer/customer_form.tpl
+CODE: id="tab-customer"
+LINE: 64
+CODE: <input type="hidden" name="address[<?php echo $address_row; ?>][address_id]" value="<?php echo $address['address_id']; ?>" />
+LINE: 364
+FILE: admin/view/template/sale/order_info.tpl
+CODE: id="tab-order"
+NOT FOUND!
+CODE: id="tab-payment"
+NOT FOUND!
+CODE: id="tab-shipping"
+NOT FOUND!
+FILE: admin/view/template/sale/order_form.tpl
+CODE: id="tab-customer"
+LINE: 36
+CODE: id="tab-payment"
+LINE: 417
+CODE: id="tab-shipping"
+LINE: 636
+----------------------------------------------------------------
+MOD: Simple Custom Data Catalog
+FILE: catalog/model/checkout/order.php
+CODE: if (!$order_info['order_status_id'] && $order_status_id) {
+LINE: 388
+CODE: $data['title'] = sprintf($language->get('text_new_
+LINE: 426
+CODE: data['payment_address']
+LINE: 526
+CODE: data['shipping_address']
+LINE: 577
+FILE: catalog/controller/account/address.php
+CODE: $find = array(
+LINE: 225
+CODE: data['addresses'][] = array(
+LINE: 264
+FILE: catalog/controller/account/order.php
+CODE: data['payment_address']
+LINE: 262
+CODE: data['shipping_address']
+LINE: 319
+----------------------------------------------------------------
+MOD: X-Shipping Pro
+FILE: catalog/view/theme/default/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/fastfood/template/checkout/shipping_method.tpl
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 22
+CODE: <?php echo $quote['title']; ?> - <?php echo $quote['text']; ?>
+LINE: 17
+FILE: catalog/view/theme/default/template/d_quickcheckout/shipping_method.tpl
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 72
+CODE: <span class="text"><%= quote.title %></span>
+LINE: 69
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 489
+CODE: api/shipping/methods
+LINE: 2154
+CODE: $data['shipping_method'] = $order_info['shipping_method'];
+LINE: 910
+----------------------------------------------------------------
